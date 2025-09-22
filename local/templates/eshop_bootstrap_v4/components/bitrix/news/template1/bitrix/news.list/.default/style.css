@@ -59,4 +59,14 @@
     text-overflow: ellipsis;
 }
 
+@media (max-width: 460px) {
+    .news-item__title {
+        color: var(--primary);
+        font-weight: 600;
+        font-size: 20px;
+    }
+    .news-item__description {
+    font-size: 18px;
+}
+}
 
